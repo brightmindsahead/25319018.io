@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favourite Game</title>
+    <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+
+<body onload="welcomeUser()">
+
+    <!-- Original Template Credit -->
+    <div style="background:#222; color:white; text-align:center; padding:12px;">
+        Original Template:
+        <a href="https://freewebsitetemplates.com/preview/ecologicalwebsitetemplate/index.html"
+           target="_blank"
+           style="color:lightblue;">
+           Ecothunder Website Template
+        </a>
+    </div>
+
+    <!-- Welcome Message -->
+    <div id="welcomeMessage" style="text-align:center; padding:20px;"></div>
+
+    <!-- Header -->
+    <div id="header">
+        <h1 style="text-align:center;">MY FAVOURITE GAME</h1>
+    </div>
+
+    <!-- Main Content -->
+    <div id="content">
+
+        <h2>THE HOUSE OF THE DEAD</h2>
+
+        <p>
+            My favorite game is "The House of the Dead", a horror-themed shooting game where players fight zombies and other terrifying creatures. I enjoy its thrilling atmosphere, challenging gameplay, and intense boss battles. The combination of horror, action, and suspense makes the game exciting and keeps me engaged every time I play.
+        </p>
+
+        <!-- Game Image -->
+        <div style="text-align:center;">
+            <img src="images/FAVE.jpg" style="width:400px; height:auto;" alt="The House of the Dead">
+        </div>
+
+        <!-- Game Rating Feature -->
+        <div id="ratingSection">
+
+            <h2>Rate This Game</h2>
+
+            <p                 >How would you rate The House of the Dead?</p>
+
+            <select id="rating">
+                <option value="1">1/5</option>
+                <option value="2">2/5</option>
+                <option value="3">3/5</option>
+                <option value="4">4/5</option>
+                <option value="5">5/5</option>
+            </select>
+
+            <button onclick="rateGame()">Submit Rating</button>
+
+            <p id="ratingResult"></p>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div id="footer">
+
+        <p>
+            Created by: HAMIM HASAN MAHMUD <br>
+            Student ID: 25319018
+        </p>
+
+    </div>
+
+    <script>
+
+        // Welcome pop-up
+        function welcomeUser(){
+
+            alert("Welcome to my website!");
+
+            personalizeMessage();
+
+        }
+
+        // Personalized welcome message
+        function personalizeMessage(){
+
+            let name = prompt("Enter your name:");
+
+            if(name === "" || name === null){
+                name = "Guest";
+            }
+
+            document.getElementById("welcomeMessage").textContent =
+            "Welcome, " + name + "! Let me introduce you to my favourite game.";
+
+        }
+
+        // Game rating function
+        function rateGame(){
+
+            let rating = document.getElementById("rating").value;
+
+            document.getElementById("ratingResult").textContent =
+            "Thank you! You rated this game " + rating + "/5.";
+
+        }
+
+    </script>
+
+</body>
+</html>
